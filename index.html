@@ -3,9 +3,184 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>interview</title>
+  <title>Narangua Ganbaatar — Backend Software Engineer</title>
+  <meta name="description" content="Narangua Ganbaatar: backend software engineer specializing in Java, distributed systems and payments.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #1b3a5c;
+      --teal: #1a8a8f;
+      --text: #222;
+      --muted: #666;
+      --bg: #f4f6f8;
+      --paper: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Lato", "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    main {
+      max-width: 860px;
+      margin: 40px auto;
+      padding: 48px 56px;
+      background: var(--paper);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+      border-radius: 6px;
+    }
+    header { text-align: center; margin-bottom: 8px; }
+    h1 {
+      margin: 0;
+      color: var(--navy);
+      font-size: 2.4rem;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+    }
+    .headline {
+      margin: 4px 0;
+      color: var(--teal);
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+    .contact {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .contact a { color: inherit; text-decoration: none; }
+    .contact a:hover { color: var(--teal); text-decoration: underline; }
+    .contact span + span::before { content: " | "; color: #aaa; }
+    h2 {
+      margin: 28px 0 10px;
+      padding-bottom: 4px;
+      border-bottom: 2px solid var(--teal);
+      color: var(--teal);
+      font-size: 1rem;
+      font-weight: 900;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+    p { margin: 0; }
+    .skills { margin: 0; padding: 0; list-style: none; }
+    .skills li { margin: 2px 0; }
+    .skills strong { color: var(--navy); }
+    .job { margin-bottom: 18px; }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .company { color: var(--navy); font-weight: 900; font-size: 1.05rem; }
+    .role { font-weight: 700; }
+    .meta { color: var(--muted); font-size: 0.95rem; white-space: nowrap; }
+    .about { color: var(--muted); font-style: italic; font-size: 0.95rem; }
+    .about strong { color: var(--navy); font-style: normal; }
+    .job ul { margin: 6px 0 0; padding-left: 20px; }
+    .job li { margin: 3px 0; }
+    .job li::marker { color: var(--teal); }
+    .edu { margin: 4px 0; }
+
+    @media (max-width: 640px) {
+      main { margin: 0; padding: 28px 20px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 1.8rem; letter-spacing: 0.08em; }
+      .contact span { display: block; }
+      .contact span + span::before { content: none; }
+      .meta { white-space: normal; }
+    }
+    @media print {
+      body { background: #fff; font-size: 12px; }
+      main { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
 </head>
 <body>
-  <h1>Hello Sunny</h1>
+  <main>
+    <header>
+      <h1>NARANGUA GANBAATAR</h1>
+      <p class="headline">Backend Software Engineer · Java · Distributed Systems · Payments</p>
+      <p class="contact">
+        <span>San Francisco, CA</span>
+        <span><a href="mailto:naranguagbtr@gmail.com">naranguagbtr@gmail.com</a></span>
+        <span><a href="https://linkedin.com/in/naranguagbtr" target="_blank" rel="noopener">linkedin.com/in/naranguagbtr</a></span>
+      </p>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        Backend software engineer with <strong>8+ years</strong> building high-reliability distributed systems in Java and
+        Spring Boot across payments, travel and telecom, including as an <strong>early engineer at an AI travel startup</strong>.
+        Specializes in event-driven architecture and production correctness: <strong>zero-message-loss Kafka pipelines</strong>,
+        <strong>idempotent payment flows</strong>, ledger reconciliation and real-time Redis-backed services. Currently owns
+        Refunds on a bank-integrated payments platform.
+      </p>
+    </section>
+
+    <section>
+      <h2>Core Skills</h2>
+      <ul class="skills">
+        <li><strong>Backend engineering:</strong> Java, Spring Boot, Spring Cloud, Spring Data JPA / Hibernate, REST API design, SQL</li>
+        <li><strong>Distributed systems:</strong> Microservices, event-driven architecture, domain-driven design, concurrency, system design</li>
+        <li><strong>Payments &amp; reliability:</strong> Idempotency, ledger reconciliation, retry / dead-letter patterns, production incident response</li>
+        <li><strong>Data &amp; messaging:</strong> Apache Kafka, PostgreSQL, MySQL, Redis (caching, GEO, Sorted Sets)</li>
+        <li><strong>Cloud &amp; observability:</strong> AWS, Docker, Kubernetes, CI/CD, Prometheus, Grafana, Splunk</li>
+        <li><strong>Testing &amp; tooling:</strong> JUnit, Mockito, Git, Maven, Claude Code</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="job">
+        <div class="row"><span class="company">InnoSolution LLC</span><span class="meta">San Francisco, CA</span></div>
+        <div class="row"><span class="role">Software Engineer</span><span class="meta">Mar 2025 – Present</span></div>
+        <p class="about">Small fintech startup connecting mid-size enterprise clients to local banks and payment gateways in Mongolia.</p>
+        <ul>
+          <li>Built services connecting clients' checkout and billing to <strong>local banks' payment APIs and QR payment gateways</strong>: invoicing, payment callbacks and settlement status.</li>
+          <li>Re-architected a legacy payments monolith into a domain-driven, multi-module Spring Boot app; <strong>owned the Refunds module end to end</strong>, including its bounded context and API contracts.</li>
+          <li>Implemented Kafka retry topics with exponential backoff and dead-letter queues for payment status events, achieving <strong>zero message loss during peak sales</strong>.</li>
+          <li>Built idempotency keys and automated daily reconciliation between payment services and the ledger, <strong>eliminating duplicate charges</strong>.</li>
+          <li>Led AI-assisted refactoring with Claude Code to migrate Spring Boot 2 to 3, <strong>cutting manual migration effort by ~60%</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="row"><span class="company">CheckinsAI</span><span class="meta">San Francisco, CA (Remote)</span></div>
+        <div class="row"><span class="role">Software Engineer — Early Engineer</span><span class="meta">Jan 2023 – Feb 2025</span></div>
+        <p class="about">AI travel recommendation and booking startup. <strong>Joined as an early engineer in its founding year.</strong></p>
+        <ul>
+          <li>Built a real-time recommendation engine on users' location and interests, using Redis caching, GEO and Sorted Sets to <strong>cut database load and speed up responses</strong>.</li>
+          <li>Built a Spring Boot pipeline ingesting AWS and TripAdvisor API data, enriched with internal datasets, to expand the customer-facing "Local Attractions" database.</li>
+          <li>Hardened high-frequency third-party API polling with error handling and retry logic, achieving <strong>99.9% data consistency</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="row"><span class="company">G-Mobile LLC</span><span class="meta">Ulaanbaatar, Mongolia</span></div>
+        <div class="row"><span class="role">Software Engineer</span><span class="meta">Aug 2017 – Nov 2021</span></div>
+        <p class="about">One of Mongolia's four national mobile network operators, providing voice, data and digital services.</p>
+        <ul>
+          <li>Built a configurable promotion engine in Spring Boot, turning business requirements into rule-based policies (Builder pattern) and <strong>applying customer-specific promotions</strong> through optimized filtering logic.</li>
+          <li>Designed RESTful <strong>subscriber-management and billing microservices</strong> with centralized exception handling and JUnit test coverage.</li>
+          <li>Built a customer registration and SMS/email notification service; used ExecutorService for <strong>concurrent processing to cut alert latency</strong> and optimized the MySQL schema.</li>
+          <li>Migrated legacy SOAP services to RESTful APIs, simplifying integration for internal and partner systems.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="row edu"><strong>M.S., Computer Science — Maharishi International University, Fairfield, IA</strong><span class="meta">Feb 2022 – Jan 2023</span></div>
+      <div class="row edu"><strong>B.S., Information Technology — Mongolian University of Science and Technology, Mongolia</strong></div>
+    </section>
+  </main>
 </body>
 </html>
